@@ -177,7 +177,7 @@ Avoid:
 
 If a unit test needs heavy mocking to be possible, pause and re-check the design. That often means the code is too coupled.
 
-For more pitfalls, read [testing-anti-patterns.md](/Users/abhishekmmgn/.agents/skills/test-driven-development/testing-anti-patterns.md) when adding mocks or test-only helpers.
+For more pitfalls, read [testing-anti-patterns.md](./testing-anti-patterns.md) when adding mocks or test-only helpers.
 
 ## Frontend Testing
 
